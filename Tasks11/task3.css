@@ -1,0 +1,243 @@
+*{
+    margin: 0px;
+    font-family:sans-serif;
+   }
+    #main2>a{
+        margin: 15px;
+        font-size: 20px;
+        text-decoration-line: none;
+        font-family: 'Nicotine Stains', sans-serif;
+        color: white ;
+    }
+    #main2>a:hover{
+        color: blueviolet;
+    }
+    
+    #main{
+        display: flex;
+        align-items: center;
+        position: fixed;
+        width: 1000vh;
+        /*  margin-left: 70px;*/
+        background-color: rgb(0, 0, 0,0.5);
+    }
+    #main>#logo{
+        margin-left: 70px;
+    }
+    #maincontent{
+        background-image: url(./Images/app-link-background\ \(1\).svg);
+        background-size: cover;
+        height: 100vh;
+        text-align: center;
+    }
+    #maincontent>h3{
+        color: white;
+        font-family: "Joti One", serif;
+        font-size: 80px;
+     text-transform: uppercase;
+     padding-top: 300px;
+    }
+    #order{
+        padding:10px 20px;
+        border-radius: 10px;
+        border: none;
+        font-family: sans-serif;
+        color: white;
+        font-size: 19px;
+        font-weight: 700;
+        background-color: #FF5672;
+        margin-top: 30px;
+    }
+    #download{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 10px;
+    }
+    #feat{
+        text-align: center;
+        color: #424242;
+        font-size: 55px;
+        font-weight: 700;
+        text-align: center;
+        padding: 50px;
+    }
+    #features1{
+
+        display: flex;
+        justify-content: space-around;
+        margin: 40px 0px;
+        text-align: center;
+    }
+    .features{
+        display: flex;
+        flex-direction: column;
+    }
+    .feature-description{
+        margin: 40px 0;
+     color: #424242;
+     font-size: 20px;
+     text-align: center;
+     width: 190px;
+     text-transform: capitalize
+    }
+    #page2{
+        background-image: url(./Images/banner-1.webp);
+        background-size: cover;
+        height: 100vh;
+    }
+    #page2>p{
+        font-family: sans-serif;
+        font-family: "Joti One", serif;
+        text-align: center;
+        color: white;
+        padding-top: 400px;
+        font-size: 80px;
+    }
+    #page3{
+        background-image: url(./Images/banner-2.webp);
+        background-size: cover;
+        height: 100vh;
+        text-align: center;  
+    }
+    #page3>p{
+        font-family: sans-serif;
+        font-family: "Joti One", serif;
+        text-align: center;
+        color: white;
+        padding-top: 350px;
+        font-size: 80px;
+    }
+    #page3>button{
+        padding: 20px;
+        width: 250px;
+        font-size: x-large;
+        border: none;
+        background: none;
+        outline: 2px solid white;
+        color: white;
+        border-radius: 30px;
+        margin-top: 150px;
+        cursor: pointer;
+    }
+    .contact{
+        border: 2px solid black;
+        padding: 20px;
+        line-height: 40px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        
+    }
+    #email{
+        font-size: 20px;
+        padding: 30px;
+        border-radius: 40px;
+        width: 350px;
+    }
+    #abc{
+        display: flex;
+        align-items: center;
+    }
+    #play{
+        display: flex;
+        margin-left: -70px;
+    }
+    #connect{
+        display: flex;
+        justify-content: space-around;
+    }
+    #kmail{
+        display: flex;
+        align-items: center;
+        margin-top: 20px;
+    }
+    #phone{
+        display: flex;
+        align-items: center;
+        margin-top: 20px;
+    }
+    #contact2>ul>li{
+        line-height: 40px;
+    }  
+    #contact2>h2{
+        padding: 20px;
+    }  
+    #contact3>p{
+        line-height: 35px;
+    }   
+    #connectwithus{
+        display: grid;
+        grid-template-rows: repeat(1,1fr);
+        grid-template-columns: repeat(3,fr);
+        justify-content: space-around;
+        align-items: center;
+    } 
+    #contact1{
+        grid-column-start: 1;
+        grid-column-end: 2;
+    }
+    #contact2{
+        grid-column-start: 2;
+        grid-column-end: 3;
+    }
+    #contact3{
+        grid-column-start: 3;
+        grid-column-end: 4;
+    }
+    #contact1>h2{
+        padding: 20px;
+        margin-top: -28px;
+    }
+    
+    #HO>h2{
+        padding: 20px;
+    }
+
+    #loc>h2{
+        padding: 20px;
+    }
+    #icons{
+        display: flex;
+        align-items: center;
+    }
+    #icons img{
+        padding: 10px;
+    }
+    #mainloc{
+        display: grid;
+        grid-template-rows: repeat(1,1fr);
+        grid-template-columns: repeat(3,1fr);
+        justify-content: space-around;
+        align-items: center;
+    }
+    #HO{
+        grid-column-start:1;
+        grid-column-end: 2;
+        margin-left: 105px;
+    }
+    #loc{
+        grid-column-start: 2;
+        grid-column-end: 3;
+        margin-top: -35px;
+    }
+    #follow{
+        grid-column-start: 3;
+        grid-column-end: 4;
+    }
+    footer>h1{
+        text-align: center;
+        padding: 40px;
+    }
+    footer h2{
+        font-family: sans-serif;
+        font-size: 35px;
+        color: #424242;
+    }
+    footer a{
+        text-decoration: none;
+        color:#FF5672;
+    }
+    .a::marker{
+        color: #FF5672;
+    }
